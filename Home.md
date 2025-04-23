@@ -6,7 +6,7 @@ This wiki contains documentation for the EZX API platform, including tools, usag
 
 ## 📦 Sample Applications and SDKs
 
-- [🟣 Python Sample App (ezx-sample-py)](https://github.com/EZXInc/ezx-sample-py)
+- 🟣 [Python SDK](https://github.com/EZXInc/ezx-sample-py)
 - 🔵 Java SDK 
 - 🟠 C# SDK 
 - 🟢 C++ SDK 
