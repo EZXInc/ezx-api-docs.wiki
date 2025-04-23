@@ -15,7 +15,7 @@ To activate simulation behavior:
 ## ⚙️ Configuration Modes
 
 ### Random Fill Simulation
-Set this in your config XML:
+EZX staff can configure simulator to randomly fill orders if no other simulation is selected.  Settings below are for reference only.  EZX staff needs to update this on the server.
 
 ```xml
 <RandomModeBlock>
@@ -82,32 +82,6 @@ Cancel chains and edge cases:
 Set `TargetLocationID` or `TargetSubID` to indicate broker behavior:
 - `BAML`, `INET` trigger specific simulations
 - Legs like `AAPL`, `GOOG`, `GE` yield partials, rejects, etc.
-
----
-
-## 🧰 Useful Tools
-
-### SimulatorCommandSender
-
-Run:
-```bash
-/usr/iServer/scripts/simulatorCommandSender.sh -i localhost -p 18000 -m marketdatatest
-```
-
-Used to:
-- Start market data streaming
-- Push FIX messages for testing
-
-### Send FIX Messages
-
-```bash
-simulatorCommandSender.sh -i localhost -p 18000 -m sendmessage /path/to/file.txt
-```
-
-Example file contents:
-```
-EZX-TEST|8=FIX.4.2^A9=384^A35=AB...
-```
 
 ---
 
