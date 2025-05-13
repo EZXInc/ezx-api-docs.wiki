@@ -85,9 +85,13 @@ Set `TargetLocationID` or `TargetSubID` to indicate broker behavior:
 
 ---
 
-## 🧼 Cleanup
+## 🔀 Security Definition Request Scenarios
+- The Simulator automatically ACKs the request.
+- To trigger a reject set `test=rej`.  This will cause the request to be rejected.
 
-Any references to specific client test cases (e.g., FEIS) were removed from this page.
+---
+
+## 🧼 Contact Us
 
 If you need a specific simulation scenario not listed here, please contact [support@ezxinc.com](mailto:support@ezxinc.com).
 
